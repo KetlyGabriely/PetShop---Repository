@@ -1,5 +1,9 @@
 package com.ControlePetShop.Repository;
 
-public interface EnderecoRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.ControlePetShop.Entity.Endereco;
+
+public interface EnderecoRepository extends JpaRepository<Endereco, Long>{
 
 }

@@ -1,5 +1,9 @@
 package com.ControlePetShop.Repository;
 
-public interface PetRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.ControlePetShop.Entity.Pet;
+
+public interface PetRepository extends JpaRepository<Pet, Long>{
 
 }

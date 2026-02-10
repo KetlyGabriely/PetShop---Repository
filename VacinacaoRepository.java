@@ -1,5 +1,9 @@
 package com.ControlePetShop.Repository;
 
-public interface VacinacaoRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.ControlePetShop.Entity.Vacinacao;
+
+public interface VacinacaoRepository extends JpaRepository<Vacinacao, Long>{
 
 }
